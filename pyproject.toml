@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyminimap2"
-version = "2.30.3"
+version = "2.31"
 description = "Python wrapper for minimap2 with stdout/stderr capture"
 readme = "README.md"
 license = {text = "MIT"}
