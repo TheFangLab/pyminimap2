@@ -1,4 +1,4 @@
-from setuptools import setup, Extension, find_packages
+from setuptools import setup, Extension
 import os
 import glob
 import sys
@@ -36,12 +36,9 @@ if sys.platform.startswith('linux'):
     libraries.append('pthread')
 
 setup(
-    name='pyminimap2',
-    version='2.31',
-    description='Python wrapper for minimap2 with stdout/stderr capture',
-    # We use find_packages where='src' to locate the pyminimap2 package
-    packages=find_packages(where='src'),
-    package_dir={'': 'src'},
+    # name / version / description / packages / package_dir are declared in
+    # pyproject.toml ([project] and [tool.setuptools]) and are the single
+    # source of truth. This file only handles building the C extension.
     ext_modules=[
         Extension(
             name='pyminimap2._core',
