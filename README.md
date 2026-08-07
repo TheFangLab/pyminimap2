@@ -24,7 +24,7 @@ pip install pyminimap2
 Option 2: Clone and compile from source
 
 ```bash
-git clone https://github.com/TheFangLab/pyminimap2.git
+git clone --recursive https://github.com/TheFangLab/pyminimap2.git
 cd pyminimap2
 pip install .
 ```
