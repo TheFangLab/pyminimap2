@@ -37,7 +37,7 @@ if sys.platform.startswith('linux'):
 
 setup(
     name='pyminimap2',
-    version='2.30.3',
+    version='2.31',
     description='Python wrapper for minimap2 with stdout/stderr capture',
     # We use find_packages where='src' to locate the pyminimap2 package
     packages=find_packages(where='src'),
