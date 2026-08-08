@@ -13,6 +13,12 @@ sources = glob.glob(os.path.join(minimap2_dir, '*.c'))
 # Exclude example.c as it contains its own main()
 sources = [s for s in sources if 'example.c' not in s]
 
+# Collect all .h headers in minimap2/. These are #included by the sources and
+# must ship in the source distribution. Listing them in the Extension's
+# "depends" makes setuptools include them in the sdist (and is also used for
+# rebuild detection when a header changes).
+headers = glob.glob(os.path.join(minimap2_dir, '*.h'))
+
 # Add our custom wrapper
 # The new wrapper is at src/pyminimap2/_pyminimap2.c
 wrapper_source = os.path.join('src', 'pyminimap2', '_pyminimap2.c')
@@ -44,6 +50,7 @@ setup(
             name='pyminimap2._core',
             sources=sources,
             include_dirs=[minimap2_dir],
+            depends=headers,
             define_macros=define_macros,
             extra_compile_args=extra_compile_args,
             libraries=libraries
