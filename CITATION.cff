@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "pyminimap2: a Python wrapper for minimap2"
+abstract: "Python wrapper for minimap2 with stdout/stderr capture."
+authors:
+  - family-names: Fang
+    given-names: Li
+    affiliation: "Sun Yat-sen University"
+repository-code: "https://github.com/TheFangLab/pyminimap2"
+url: "https://github.com/TheFangLab/pyminimap2"
+doi: "10.5281/zenodo.25031315"
+license: MIT
+version: "2.31.3"
+date-released: "2026-12-10"
+keywords:
+  - minimap2
+  - bioinformatics
+  - sequence alignment
+  - genomics
