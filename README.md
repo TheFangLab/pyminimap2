@@ -1,5 +1,5 @@
 [![PyPI version](https://img.shields.io/pypi/v/pyminimap2.svg)](https://pypi.org/project/pyminimap2/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25031315.svg)](https://doi.org/10.5281/zenodo.25031315)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25031314.svg)](https://doi.org/10.5281/zenodo.25031314)
 
 # pyminimap2: a Python wrapper for minimap2
 
@@ -98,15 +98,15 @@ print(pymm2.main('--version')[0])
 If you use this package in your research, please cite it as:
 
 ```
-@software{li_fang_2026_25031315,
+@software{li_fang_2026_25031314,
   author       = {Li Fang},
   title        = {TheFangLab/pyminimap2: a Python wrapper for minimap2},
   month        = dec,
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {v2.31.2},
-  doi          = {10.5281/zenodo.25031315},
-  url          = {https://doi.org/10.5281/zenodo.25031315},
+  version      = {v2.31.3},
+  doi          = {10.5281/zenodo.25031314},
+  url          = {https://doi.org/10.5281/zenodo.25031314},
 }
 ```
 
