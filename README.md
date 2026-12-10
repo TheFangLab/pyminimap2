@@ -1,5 +1,5 @@
 [![PyPI version](https://img.shields.io/pypi/v/pyminimap2.svg)](https://pypi.org/project/pyminimap2/)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25031315.svg)](https://doi.org/10.5281/zenodo.25031315)
 
 # pyminimap2: a Python wrapper for minimap2
 
@@ -92,6 +92,23 @@ print(pymm2.main('--version')[0])
 ## Maintainers
 
 `pyminimap2` is currently maintained by [Li Fang](https://fanglab.cn) at Sun Yat-sen University. For issues and feature requests, please open an issue [here](https://github.com/TheFangLab/pyminimap2/issues).
+
+## Citation
+
+If you use this package in your research, please cite it as:
+
+```
+@software{li_fang_2026_25031315,
+  author       = {Li Fang},
+  title        = {TheFangLab/pyminimap2: a Python wrapper for minimap2},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v2.31.2},
+  doi          = {10.5281/zenodo.25031315},
+  url          = {https://doi.org/10.5281/zenodo.25031315},
+}
+```
 
 ## Acknowledgments
 
